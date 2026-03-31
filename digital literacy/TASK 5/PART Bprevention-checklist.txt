@@ -1,0 +1,32 @@
+
+Stay Safe Online — Checklist for College Students in India
+Purpose: Cybersecurity Awareness 
+ Audience: College Students 
+Country: India
+     General Online Safety Tips
+#	Actionable Tip
+1	Use strong, unique passwords — Create passwords with a mix of uppercase, lowercase, numbers, and symbols (e.g., J@th!n9#2025). Never use your name, birthdate, or "password123". Use a different password for every account.
+2	Enable Two-Factor Authentication (2FA) — Turn on 2FA on Gmail, Instagram, WhatsApp, and banking apps. Even if someone steals your password, they cannot log in without the OTP sent to your phone.
+3	Never click unknown links — Whether it arrives via WhatsApp, SMS, email, or Instagram DM — if you did not expect it, do not click it. Hover over links first to check where they actually lead.
+4	Keep your apps and phone updated — Software updates patch security vulnerabilities. Outdated apps are easy entry points for attackers. Enable auto-updates on your phone wherever possible.
+5	Be careful what you post publicly — Never post your college ID, hostel address, daily schedule, or phone number on any public social media profile. Oversharing is one of the biggest risks for students.
+6	Use secure Wi-Fi only — Avoid doing anything sensitive — logging into accounts, making payments, checking emails — on public or college café Wi-Fi. Use mobile data or a trusted VPN instead.
+
+
+
+
+ Financial & UPI Safety Tips (Mandatory — Min. 2)
+#	Actionable Tip
+7	Understand the difference between Send and Receive on UPI — A collect request always means money is going OUT of your account, not coming in. Never approve a UPI collect request from an unknown number — no genuine buyer or sender ever needs you to approve a request to pay you.
+8	Never share your UPI PIN, OTP, or CVV with anyone — No bank, UPI app, customer support executive, or government official will ever ask for your PIN or OTP over a call or message. If someone asks — it is 100% a fraud attempt. Hang up immediately.
+9	Verify before scanning any QR code — Fraudsters replace legitimate QR codes at shops or send fake ones via WhatsApp. Always confirm the merchant name shown on your UPI app before entering your PIN and completing the transaction.
+10	Set a daily UPI transaction limit — In your Google Pay, PhonePe, or Paytm settings, set a low daily spending limit. This minimises the damage in case your phone or account is ever compromised without your knowledge.
+
+ Reporting Channels — Know These by Heart
+Channel	Details
+ National Cyber Crime Portal	Visit cybercrime.gov.in — Report any cybercrime online including UPI fraud, phishing, cyberbullying, and identity theft. Available 24/7.
+ Cyber Crime Helpline	Call 1930 — India's dedicated cyber fraud helpline. Call immediately after a fraud occurs — quick reporting increases the chance of freezing the fraudster's account before they withdraw the money.
+ Your Bank's Helpline	Call your bank immediately if your UPI or debit/credit card is misused. Ask them to freeze the transaction. Most banks have 24/7 helplines.
+ Local Cyber Cell	Visit your nearest police station and ask for the Cyber Crime Cell to file an offline complaint if needed.
+
+
